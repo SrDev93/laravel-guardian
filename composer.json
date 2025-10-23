@@ -1,0 +1,31 @@
+{
+  "name": "srdev93/laravel-guardian",
+  "description": "Laravel Guardian - Security & Performance Suite for Laravel.",
+  "type": "library",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Sajad Rahmani",
+      "email": "sst.sajad.e@gmail.com"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "SrDev93\\LaravelGuardian\\": "src/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "SrDev93\\LaravelGuardian\\GuardianServiceProvider"
+      ],
+      "aliases": {
+        "Guardian": "SrDev93\\LaravelGuardian\\Facades\\Guardian"
+      }
+    }
+  },
+  "require": {
+    "php": "^8.1|^8.2|^8.3|^8.4",
+    "illuminate/support": "^10.0|^11.0|^12.0"
+  }
+}
